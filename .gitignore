@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/LaundryManagementApi/.vs
+/LaundryManagementApi/bin/Debug/net10.0
+/.vs
+/LaundryManagementApi/obj
+/LaundryMgmt.Application/bin/Debug/net10.0
+/LaundryMgmt.Application/obj
+/LaundryMgmt.Domain/bin/Debug/net10.0
+/LaundryMgmt.Infrastructure/bin/Debug/net10.0
+/LaundryMgmt.Shared/bin/Debug/net10.0
+/LaundryMgmt.Shared/obj
