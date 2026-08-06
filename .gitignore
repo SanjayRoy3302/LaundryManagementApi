@@ -12,3 +12,8 @@
 /LaundryMgmt.Infrastructure/bin/Debug/net10.0
 /LaundryMgmt.Shared/bin/Debug/net10.0
 /LaundryMgmt.Shared/obj
+/LaundryManagementApi/Properties/PublishProfiles
+/LaundryManagementApi/bin/Release/net10.0
+/LaundryMgmt.Application/bin/Release/net10.0
+/LaundryMgmt.Domain/bin/Release/net10.0
+/LaundryMgmt.Infrastructure/bin/Release/net10.0
